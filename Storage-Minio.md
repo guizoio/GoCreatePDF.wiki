@@ -5,8 +5,8 @@
 
 1. Login screen, log in with the credentials provided in the [docker-compose](https://github.com/guizoio/GoCreatePDF/blob/main/docker-compose.yml) file.
 * environment
-* * MINIO_ROOT_USER
-* * MINIO_ROOT_PASSWORD
+* * **MINIO_ROOT_USER**
+* * **MINIO_ROOT_PASSWORD**
 
 ### Let's create the bucket
 1. Top right menu, **buckets** option, then **create bucket** button.
@@ -24,3 +24,15 @@
 2. Fill in the agreement, username and password fields.
 3. Select all policy fields, _consolAdmin_, _diagnostics_, _readonly_, _readwrite_, _writeonly_.
 4. Button **Save**
+
+### Let's configure the user's access key
+1. Right after creating the user, access its options by clicking on the user, this screen will open.
+![service Account](https://github.com/guizoio/GoCreatePDF/blob/main/stuff/img/service_account.png)
+2. Let's click on **Service Accounts**, and then on **Create service account**.
+3. When opening the modal let's create in create.
+![Token](https://github.com/guizoio/GoCreatePDF/blob/main/stuff/img/token.png)
+4. When we get to this screen, let's copy the fields to our [env.example]() file.
+* env.example
+* * **ACCESS_KEY_ID**, will receive the field = **Access Key**
+* * **SECRET_ACCESS_KET**, will receive the field = **Secret Key**
+5. Then you can close the modal. and it's configured.
