@@ -8,11 +8,11 @@
 
 # Endpoint Download
 ## Download object
-_**GET**_ `localhost:8080/storage/download/:bucket/:object`
+* _**GET**_ `localhost:8080/storage/download/:bucket/:object`
 
 # Endpoint Create File PDF
 ## Create file
-_**POST**_ `localhost:8080/create`
+* _**POST**_ `localhost:8080/create`
 
 **Request body json**
 ```JSON
