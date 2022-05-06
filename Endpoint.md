@@ -1,18 +1,17 @@
-# Endpoint
-## Endpoint List
-### Link Minio
+# Endpoint List
+## Link Minio
 * _**GET**_ `localhost:8080/storage/check`
-### Buckets list
+## Buckets list
 * _**GET**_ `localhost:8080/list/buckets`
-### Bucket object list
+## Bucket object list
 * _**GET**_ `localhost:8080/list/:bucket`
 
-## Endpoint Download
-### Download object
+# Endpoint Download
+## Download object
 _**GET**_ `localhost:8080/storage/download/:bucket/:object`
 
-## Endpoint Create File PDF
-### Create file
+# Endpoint Create File PDF
+## Create file
 _**POST**_ `localhost:8080/create`
 
 **Request body json**
@@ -35,7 +34,4 @@ _**POST**_ `localhost:8080/create`
     "telephone": "(86) 3603-8230"
 }
 ```
-
-**Response**
-
-**object**
+**Response**: **object**, (file name).
