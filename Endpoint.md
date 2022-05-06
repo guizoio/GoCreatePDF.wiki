@@ -1,8 +1,21 @@
 # Endpoint
+## Endpoint List
+### Link Minio
+* _**GET**_ `localhost:8080/storage/check`
+### Buckets list
+* _**GET**_ `localhost:8080/list/buckets`
+### Bucket object list
+* _**GET**_ `localhost:8080/list/:bucket`
+
+## Endpoint Download
+### Download object
+_**GET**_ `localhost:8080/storage/download/:bucket/:object`
+
+## Endpoint Create File PDF
+### Create file
 _**POST**_ `localhost:8080/create`
 
 **Request body json**
-
 ```JSON
 {
     "file_pdf": 1,
@@ -25,4 +38,4 @@ _**POST**_ `localhost:8080/create`
 
 **Response**
 
-_File PDF_
+**object**
