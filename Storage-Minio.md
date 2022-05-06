@@ -31,7 +31,7 @@
 2. Let's click on **Service Accounts**, and then on **Create service account**.
 3. When opening the modal let's create in create.
 ![Token](https://github.com/guizoio/GoCreatePDF/blob/main/stuff/img/token.png)
-4. When we get to this screen, let's copy the fields to our [env.example]() file.
+4. When we get to this screen, let's copy the fields to our [env.example](https://github.com/guizoio/GoCreatePDF/blob/main/.env.example) file.
 * env.example
 * * **ACCESS_KEY_ID**, will receive the field = **Access Key**
 * * **SECRET_ACCESS_KET**, will receive the field = **Secret Key**
