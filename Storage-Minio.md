@@ -9,6 +9,11 @@
 * * MINIO_ROOT_PASSWORD
 
 ### Let's create the bucket
-1. Top right menu, **buckets** option, then **create bucket** button
+1. Top right menu, **buckets** option, then **create bucket** button.
+![Create bucket](https://github.com/guizoio/GoCreatePDF/blob/main/stuff/img/create_bucket.png)
+![Bucket](https://github.com/guizoio/GoCreatePDF/blob/main/stuff/img/bucket.png)
 
+2. Bucket Name: **pdf**
+3. Button **Create Bucket**
 
+### Now let's configure the user
